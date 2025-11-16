@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Nova Denúncia - EcoAlerta</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="topo">
+                <div class="marca">
+                    <img src="eco.png" alt="Logo" class="logoimg">
+                    <div class="textos">
+                        <h1>EcoAlerta</h1>
+                        <p class="slogan">Protegendo nossa natureza</p>
+                    </div>
+                </div>
+                <nav>
+                    <a href="index.html">Início</a>
+                    <a href="nova-denuncia.html" class="ativo">Nova Denúncia</a>
+                    <a href="sobre.html">Sobre</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="principal">
+            <h2>Registrar Nova Denúncia</h2>
+            <p>Preencha os dados abaixo para fazer sua denúncia ambiental</p>
+        </section>
+
+        <section class="areaform">
+            <form>
+
+                <div class="grupo">
+                    <label for="titulo">Título da Denúncia *</label>
+                    <input type="text" id="titulo" name="titulo" placeholder="Ex: Desmatamento na zona rural" required>
+                </div>
+
+                <div class="grupo">
+                    <label for="tipo">Tipo de Denúncia *</label>
+                    <select id="tipo" name="tipo" required>
+                        <option value="">-- Escolha o tipo --</option>
+                        <option value="desmatamento">🌳 Desmatamento</option>
+                        <option value="poluicaoagua">💧 Poluição de água</option>
+                        <option value="poluicaoar">💨 Poluição do ar</option>
+                        <option value="poluicaosolo">🏭 Poluição do solo</option>
+                        <option value="queimada">🔥 Queimada</option>
+                        <option value="caca">🦜 Caça ilegal</option>
+                        <option value="descarte">🗑️ Descarte irregular de lixo</option>
+                        <option value="esgoto">🚰 Despejo de esgoto</option>
+                        <option value="barulho">🔊 Poluição sonora</option>
+                        <option value="construcao">🏗️ Construção irregular</option>
+                        <option value="outros">📋 Outros</option>
+                    </select>
+                </div>
+
+                <div class="grupo">
+                    <label for="descricao">Descrição Detalhada *</label>
+                    <textarea id="descricao" name="descricao" rows="6" placeholder="Descreva com detalhes: O que aconteceu? Quando? Há quanto tempo isso ocorre? Quais os impactos observados?" required></textarea>
+                    <small>Quanto mais detalhes você fornecer, melhor será a investigação</small>
+                </div>
+
+                <div class="grupo">
+                    <label for="endereco">Endereço Completo *</label>
+                    <input type="text" id="endereco" name="endereco" placeholder="Rua, número, bairro..." required>
+                </div>
+
+                <div class="duplo">
+                    <div class="grupo">
+                        <label for="cidade">Cidade *</label>
+                        <input type="text" id="cidade" name="cidade" placeholder="Ex: São Paulo" required>
+                    </div>
+                    <div class="grupo">
+                        <label for="estado">Estado *</label>
+                        <select id="estado" name="estado" required>
+                            <option value="">-- Selecione --</option>
+                            <option value="AC">Acre</option>
+                            <option value="AL">Alagoas</option>
+                            <option value="AP">Amapá</option>
+                            <option value="AM">Amazonas</option>
+                            <option value="BA">Bahia</option>
+                            <option value="CE">Ceará</option>
+                            <option value="DF">Distrito Federal</option>
+                            <option value="ES">Espírito Santo</option>
+                            <option value="GO">Goiás</option>
+                            <option value="MA">Maranhão</option>
+                            <option value="MT">Mato Grosso</option>
+                            <option value="MS">Mato Grosso do Sul</option>
+                            <option value="MG">Minas Gerais</option>
+                            <option value="PA">Pará</option>
+                            <option value="PB">Paraíba</option>
+                            <option value="PR">Paraná</option>
+                            <option value="PE">Pernambuco</option>
+                            <option value="PI">Piauí</option>
+                            <option value="RJ">Rio de Janeiro</option>
+                            <option value="RN">Rio Grande do Norte</option>
+                            <option value="RS">Rio Grande do Sul</option>
+                            <option value="RO">Rondônia</option>
+                            <option value="RR">Roraima</option>
+                            <option value="SC">Santa Catarina</option>
+                            <option value="SP">São Paulo</option>
+                            <option value="SE">Sergipe</option>
+                            <option value="TO">Tocantins</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grupo">
+                    <label for="referencia">Ponto de Referência</label>
+                    <input type="text" id="referencia" name="referencia" placeholder="Ex: Próximo ao mercado São João">
+                    <small>Ajuda a localizar o problema mais facilmente</small>
+                </div>
+
+                <div class="grupo">
+                    <label for="data">Quando aconteceu? *</label>
+                    <input type="date" id="data" name="data" required>
+                </div>
+
+                <div class="grupo">
+                    <label for="horario">Horário (se souber)</label>
+                    <input type="time" id="horario" name="horario">
+                </div>
+
+                <div class="grupo">
+                    <label for="gravidade">Gravidade da Situação *</label>
+                    <select id="gravidade" name="gravidade" required>
+                        <option value="">-- Selecione --</option>
+                        <option value="baixa">Baixa - Problema pequeno</option>
+                        <option value="media">Média - Precisa de atenção</option>
+                        <option value="alta">Alta - Situação grave</option>
+                        <option value="urgente">Urgente - Risco imediato</option>
+                    </select>
+                </div>
+
+                <div class="grupo">
+                    <label for="imagem">Adicionar Fotos (opcional)</label>
+                    <input type="file" id="imagem" name="imagem" accept="image/*" multiple>
+                    <small>Fotos são muito importantes! Ajudam a comprovar a denúncia</small>
+                </div>
+
+                <div class="grupo">
+                    <label for="nome">Seu Nome (opcional)</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+                </div>
+
+                <div class="grupo">
+                    <label for="email">Seu Email (opcional)</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
+                    <small>Para receber atualizações sobre sua denúncia</small>
+                </div>
+
+                <div class="grupo">
+                    <label for="telefone">Seu Telefone (opcional)</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                </div>
+
+                <div class="grupo check">
+                    <label>
+                        <input type="checkbox" name="anonimo">
+                        Quero fazer denúncia anônima
+                    </label>
+                </div>
+
+                <div class="grupo check">
+                    <label>
+                        <input type="checkbox" name="contato" checked>
+                        Autorizo contato para esclarecimentos
+                    </label>
+                </div>
+
+                <button type="submit" class="enviar">📤 Enviar Denúncia</button>
+
+            </form>
+        </section>
+
+        <section class="alerta">
+            <h3>⚠️ Orientações Importantes</h3>
+            <ul>
+                <li>Seja o mais detalhado possível na descrição do problema</li>
+                <li>Informe a localização exata para facilitar a investigação</li>
+                <li>Adicione fotos sempre que possível - elas são provas importantes</li>
+                <li>Não invente informações - seja honesto</li>
+                <li>Evite expor dados pessoais de terceiros</li>
+                <li>Denúncias falsas podem resultar em consequências legais</li>
+                <li>Campos com * são obrigatórios</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="rodape">
+                <div>
+                    <h3>EcoAlerta</h3>
+                    <p>Protegendo nossa natureza</p>
+                </div>
+                <div class="direita">
+                    <p>&copy; 2025 EcoAlerta - Todos os direitos reservados</p>
+                    <p>Ajude a preservar o meio ambiente</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
